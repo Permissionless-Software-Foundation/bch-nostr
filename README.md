@@ -42,7 +42,7 @@ console.log(nostrPubKey)
 const wif = 'L2HJYqrXgsVghD5fXQZY2X4upFuvvnmF9o3cF3s3AuDix3FzbcB1'
 const {privKeyBuf, nostrPubKey} = bchNostr.keys.createNostrPubKeyFromWif({wif})
 
-const relayWs = 'wss://nostr-relay.psfoundation.info'
+const relayWs = 'wss://nostr-relay.cashstack.nl'
 
 const msg = "test message"
 
